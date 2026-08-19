@@ -1,4 +1,4 @@
-# 👋 Olá! Eu sou Erica Fernanda
+# 👋 Olá! Eu sou Erica Pacheco
 
 ### 💻 Desenvolvedora Full Stack | Analista de Suporte N2
 
@@ -126,20 +126,9 @@ Desenvolvimento de scripts e automações utilizando **Python**, incluindo manip
 
 ---
 
-## 📚 Atualmente
-
-Estou direcionando minha carreira cada vez mais para **desenvolvimento de software**, buscando unir minha experiência em suporte e conhecimento de negócio com minhas habilidades de programação.
-
-Meu objetivo é atuar no desenvolvimento de soluções que não apenas funcionem tecnicamente, mas que também resolvam problemas reais dos usuários e das empresas.
-
----
-
 ## 📫 Contato
 
-💼 **LinkedIn:** [Meu LinkedIn](https://linkedin.com)
-
-💻 **GitHub:** [Meu GitHub](https://github.com)
-
+💼 **LinkedIn:** [Meu LinkedIn]([https://linkedin.com](https://www.linkedin.com/in/erica-fernanda-s-pacheco/))
 ---
 
 ⭐ *Código é uma ferramenta. Entender o problema é o que permite construir a solução certa.*
